@@ -6,300 +6,233 @@
 <title>개인 벽지와 채팅 액션</title>
 <style>
 body { margin: 8px; }
-h2, h3 { margin-bottom: 0.4em; }
-nav a { display: inline-block; margin-right: 1em; }
+h2 { margin-bottom: 0.4em; }
 thead th { font-weight: normal; background-color: silver; }
 tbody th { font-weight: normal; text-align: left; }
 tr { vertical-align: top; }
-.events { width: 100%; }
-.events th:first-child { width: 17%; }
-.events thead th:nth-child(2) { width: 29%; }
-@media (max-width: 600px) {
-  .events th:first-child { width: 23%; }
-  .actions thead th:nth-child(2) { width: 28%; }
-  .actions thead th:last-child { width: 18%; }
-}
 a:hover { background-color: lightgrey; }
 code { white-space: nowrap; }
-.closed { color: #900; }
-details { margin-top: 1em; }
-summary { cursor: pointer; }
+.wallpapers td:first-child { text-align: right; }
+.actions td:first-of-type { white-space: nowrap; }
 </style>
 </head>
 <body>
-<div><a href="../right.htm">TOP페이지</a>　<a href="tourina.htm">명성</a>　<a href="symbol.htm">심볼 컬러</a>　<a href="syougou.htm">칭호</a>　개인 벽지와 채팅 액션</div>
+<h2 id="wallpapers">개인 벽지 (127종)</h2>
+<table class="wallpapers" border="1" cellspacing="0" cellpadding="3">
+<thead><tr><th scope="col">번호</th><th scope="col">벽지</th><th scope="col">해금 조건</th><th scope="col">진행가능 월드</th></tr></thead>
+<tbody>
+<tr id="wallpaper-1"><td>1</td><th scope="row">심플 패턴１</th><td>처음부터 선택 가능</td><td></td></tr>
+<tr id="wallpaper-2"><td>2</td><th scope="row">심플 패턴２</th><td>처음부터 선택 가능</td><td></td></tr>
+<tr id="wallpaper-3"><td>3</td><th scope="row">심플 패턴３</th><td>처음부터 선택 가능</td><td></td></tr>
+<tr id="wallpaper-4"><td>4</td><th scope="row">다같이 한숨 돌리기</th><td>처음부터 선택 가능</td><td></td></tr>
+<tr id="wallpaper-5"><td>5</td><th scope="row">헌터들의 잔치</th><td>처음부터 선택 가능</td><td></td></tr>
+<tr id="wallpaper-6"><td>6</td><th scope="row">푸기의 풍경</th><td>처음부터 선택 가능</td><td></td></tr>
+<tr id="wallpaper-7"><td>7</td><th scope="row">구쿠의 풍경</th><td><a href="../mygarden/gook-doc.htm">마이 가든에서 구쿠를 얻으면</a> 해금</td><td></td></tr>
+<tr id="wallpaper-8"><td>8</td><th scope="row">호르크의 풍경</th><td>처음부터 선택 가능</td><td></td></tr>
+<tr id="wallpaper-9"><td>9</td><th scope="row">아이루</th><td>처음부터 선택 가능</td><td></td></tr>
+<tr id="wallpaper-10"><td>10</td><th scope="row">헌터의 증표</th><td>처음부터 선택 가능</td><td></td></tr>
+<tr id="wallpaper-11"><td>11</td><th scope="row">G급 헌터의 증표</th><td>G급 헌터로 인정받으면 해금</td><td></td></tr>
+<tr id="wallpaper-12"><td>12</td><th scope="row">도스람포스</th><td>도스람포스 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-13"><td>13</td><th scope="row">도스게네포스</th><td>도스게네포스 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-14"><td>14</td><th scope="row">도스이오스</th><td>도스이오스 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-15"><td>15</td><th scope="row">얀쿡크</th><td>얀쿡크 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-16"><td>16</td><th scope="row">얀쿡크 아종</th><td>얀쿡크 아종 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-17"><td>17</td><th scope="row">얀가루루가</th><td>얀가루루가 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-18"><td>18</td><th scope="row">게리오스</th><td>게리오스 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-19"><td>19</td><th scope="row">게리오스 아종</th><td>게리오스아종 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-20"><td>20</td><th scope="row">히프노크</th><td>히프노크 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-21"><td>21</td><th scope="row">히프노크 번식기</th><td>히프노크번식기 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-22"><td>22</td><th scope="row">히프노크 희소종</th><td>히프노크희소종 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-23"><td>23</td><th scope="row">리오레이아</th><td>리오레이아 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-24"><td>24</td><th scope="row">리오레이아 아종</th><td>리오레이아아종 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-25"><td>25</td><th scope="row">리오레이아 희소종</th><td>리오레이아희소종 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-26"><td>26</td><th scope="row">리오레우스</th><td>리오레우스 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-27"><td>27</td><th scope="row">리오레우스 아종</th><td>리오레우스아종 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-28"><td>28</td><th scope="row">리오레우스 희소종</th><td>리오레우스희소종 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-29"><td>29</td><th scope="row">푸루푸루</th><td>푸루푸루 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-30"><td>30</td><th scope="row">푸루푸루 아종</th><td>푸루푸루아종 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-31"><td>31</td><th scope="row">바살모스</th><td>바살모스 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-32"><td>32</td><th scope="row">그라비모스</th><td>그라비모스 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-33"><td>33</td><th scope="row">그라비모스 아종</th><td>그라비모스아종 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-34"><td>34</td><th scope="row">모노블로스</th><td>모노블로스 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-35"><td>35</td><th scope="row">모노블로스 아종</th><td>모노블로스아종 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-36"><td>36</td><th scope="row">디아블로스</th><td>디아블로스 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-37"><td>37</td><th scope="row">디아블로스 아종</th><td>디아블로스아종 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-38"><td>38</td><th scope="row"><del>아캄토름</del></th><td><del>아캄토름 100마리 수렵</del></td><td></td></tr>
+<tr id="wallpaper-39"><td>39</td><th scope="row">티가렉스</th><td>티가렉스 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-40"><td>40</td><th scope="row">에스피나스</th><td>에스피나스 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-41"><td>41</td><th scope="row">에스피나스 아종</th><td>에스피나스아종 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-42"><td>42</td><th scope="row">에스피나스 희소종</th><td>에스피나스희소종 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-43"><td>43</td><th scope="row">벨큐로스</th><td>벨큐로스 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-44"><td>44</td><th scope="row">파리아푸리아</th><td>파리아푸리아 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-45"><td>45</td><th scope="row">듀라가우아</th><td>듀라가우아 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-46"><td>46</td><th scope="row">그렌제블</th><td>그렌제블 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-47"><td>47</td><th scope="row">도스팽고</th><td>도스팽고 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-48"><td>48</td><th scope="row">바바콩가</th><td>바바콩가 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-49"><td>49</td><th scope="row">도도블랑고</th><td>도도블랑고 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-50"><td>50</td><th scope="row">라잔</th><td>라잔 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-51"><td>51</td><th scope="row">카무·올가론</th><td>카무·올가론 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-52"><td>52</td><th scope="row">노노·올가론</th><td>노노·올가론 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-53"><td>53</td><th scope="row">고고모아</th><td>고고모아 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-54"><td>54</td><th scope="row">다이묘자자미</th><td>다이묘자자미 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-55"><td>55</td><th scope="row">쇼군기자미</th><td>쇼군기자미 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-56"><td>56</td><th scope="row"><del>센가오렌</del></th><td><del>센가오렌 100마리 수렵</del></td><td></td></tr>
+<tr id="wallpaper-57"><td>57</td><th scope="row">아크라·바심</th><td>아크라·바심 100마리 토벌</td><td></td></tr>
+<tr id="wallpaper-58"><td>58</td><th scope="row">아크라·제비아</th><td>아크라·제비아 100마리 토벌</td><td></td></tr>
+<tr id="wallpaper-59"><td>59</td><th scope="row">타이쿤자무자</th><td>타이쿤자무자 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-60"><td>60</td><th scope="row">가노토토스</th><td>가노토토스 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-61"><td>61</td><th scope="row">가노토토스 아종</th><td>가노토토스아종 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-62"><td>62</td><th scope="row">볼가노스</th><td>볼가노스 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-63"><td>63</td><th scope="row">볼가노스 아종</th><td>볼가노스 아종 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-64"><td>64</td><th scope="row">도스가레오스</th><td>도스가레오스 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-65"><td>65</td><th scope="row">아비올그</th><td>아비올그 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-66"><td>66</td><th scope="row">오나즈치</th><td>오나즈치 100마리 토벌</td><td></td></tr>
+<tr id="wallpaper-67"><td>67</td><th scope="row">키린</th><td>키린 100마리 토벌</td><td></td></tr>
+<tr id="wallpaper-68"><td>68</td><th scope="row">크샬다오라</th><td>크샬다오라 100마리 토벌</td><td></td></tr>
+<tr id="wallpaper-69"><td>69</td><th scope="row"><del>크샬다오라[녹]</del></th><td><del>크샬다오라[녹슨]100마리 토벌</del></td><td></td></tr>
+<tr id="wallpaper-70"><td>70</td><th scope="row">테오·테스카토르</th><td>테오·테스카토르 100마리 토벌</td><td></td></tr>
+<tr id="wallpaper-71"><td>71</td><th scope="row">나나·테스카토리</th><td>나나·테스카토리 100마리 토벌</td><td></td></tr>
+<tr id="wallpaper-72"><td>72</td><th scope="row"><del>밀라보레아스</del></th><td><del>밀라보레아스 100마리 토벌</del></td><td></td></tr>
+<tr id="wallpaper-73"><td>73</td><th scope="row"><del>홍룡</del></th><td><del>홍룡 100마리 토벌</del></td><td></td></tr>
+<tr id="wallpaper-74"><td>74</td><th scope="row"><del>조룡</del></th><td><del>조룡 100마리 토벌</del></td><td></td></tr>
+<tr id="wallpaper-75"><td>75</td><th scope="row">라오샨룽</th><td>라오샨룽 100마리 토벌</td><td></td></tr>
+<tr id="wallpaper-76"><td>76</td><th scope="row">라오샨룽 아종</th><td>라오샨룽 아종 100마리 토벌</td><td></td></tr>
+<tr id="wallpaper-77"><td>77</td><th scope="row"><del>야마츠카미</del></th><td><del>야마츠카미 100마리 토벌</del></td><td></td></tr>
+<tr id="wallpaper-78"><td>78</td><th scope="row">루코디오라</th><td>루코디오라 100마리 토벌</td><td></td></tr>
+<tr id="wallpaper-79"><td>79</td><th scope="row">포카라돈</th><td>포카라돈 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-80"><td>80</td><th scope="row">파르노크</th><td>파르노크 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-81"><td>81</td><th scope="row">휴지키키</th><td>휴지키키 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-82"><td>82</td><th scope="row">미드가론</th><td>미드가론 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-83"><td>83</td><th scope="row">아놀파티스</th><td>아놀파티스 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-84"><td>84</td><th scope="row">기어올그</th><td>기어올그 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-85"><td>85</td><th scope="row"><del>이름 없는 항목</del></th><td></td><td></td></tr>
+<tr id="wallpaper-86"><td>86</td><th scope="row">레비디오라</th><td>레비디오라 100마리 토벌</td><td></td></tr>
+<tr id="wallpaper-87"><td>87</td><th scope="row"><del>이름 없는 항목</del></th><td></td><td></td></tr>
+<tr id="wallpaper-88"><td>88</td><th scope="row">샨티엔</th><td>샨티엔 100마리 토벌</td><td></td></tr>
+<tr id="wallpaper-89"><td>89</td><th scope="row"><del>이름 없는 항목</del></th><td></td><td></td></tr>
+<tr id="wallpaper-90"><td>90</td><th scope="row">바루라갈</th><td>바루라갈 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-91"><td>91</td><th scope="row">제르레우스</th><td>제르레우스 100마리 토벌</td><td></td></tr>
+<tr id="wallpaper-92"><td>92</td><th scope="row">고우갈프</th><td>고우갈프 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-93"><td>93</td><th scope="row">메라기나스</th><td>메라기나스 100마리 토벌</td><td></td></tr>
+<tr id="wallpaper-94"><td>94</td><th scope="row">울키</th><td>포로쿠루루 1마리 수렵</td><td></td></tr>
+<tr id="wallpaper-95"><td>95</td><th scope="row">포로쿠루루</th><td>포로쿠루루 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-96"><td>96</td><th scope="row">디오렉스</th><td>디오렉스 100마리 토벌</td><td></td></tr>
+<tr id="wallpaper-97"><td>97</td><th scope="row">갈바다오라</th><td>갈바다오라 100마리 토벌</td><td></td></tr>
+<tr id="wallpaper-98"><td>98</td><th scope="row">이나가미</th><td>이나가미 100마리 토벌</td><td></td></tr>
+<tr id="wallpaper-99"><td>99</td><th scope="row">포볼바룸</th><td>포볼바룸 100마리 토벌</td><td></td></tr>
+<tr id="wallpaper-100"><td>100</td><th scope="row">바르사블로스</th><td>바르사블로스 100마리 토벌</td><td></td></tr>
+<tr id="wallpaper-101"><td>101</td><th scope="row">그레아도모스</th><td>그레아도모스 100마리 토벌</td><td></td></tr>
+<tr id="wallpaper-102"><td>102</td><th scope="row">하루도메르그</th><td>하루도메르그 100마리 토벌</td><td></td></tr>
+<tr id="wallpaper-103"><td>103</td><th scope="row">진오우거</th><td>진오우거 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-104"><td>104</td><th scope="row">가스라바즈라</th><td>가스라바즈라 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-105"><td>105</td><th scope="row">이블조</th><td>이블조 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-106"><td>106</td><th scope="row">브라키디오스</th><td>브라키디오스 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-107"><td>107</td><th scope="row">토리도쿠레스</th><td>토리도쿠레스 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-108"><td>108</td><th scope="row">벨리오로스</th><td>벨리오로스 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-109"><td>109</td><th scope="row">토아·테스카토라</th><td>토아·테스카토라 100마리 토벌</td><td></td></tr>
+<tr id="wallpaper-110"><td>110</td><th scope="row">우라간킨</th><td>우라간킨 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-111"><td>111</td><th scope="row">관조룸</th><td>관조룸 100마리 토벌</td><td></td></tr>
+<tr id="wallpaper-112"><td>112</td><th scope="row">나르가쿠르가</th><td>나르가쿠르가 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-113"><td>113</td><th scope="row">진오우거 아종</th><td>진오우거 아종 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-114"><td>114</td><th scope="row">보쟌</th><td>보쟌 100마리 토벌</td><td></td></tr>
+<tr id="wallpaper-115"><td>115</td><th scope="row">제나세리스</th><td>제나세리스 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-116"><td>116</td><th scope="row">고어·마가라</th><td>고어·마가라 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-117"><td>117</td><th scope="row">피안도 콜라보</th><td><a href="../quest/xe_hr.htm#l9D19">그 섬의 이름은 피안도</a></td><td>스트롱</td></tr>
+<tr id="wallpaper-118"><td>118</td><th scope="row">케오알볼</th><td>케오알볼 100마리 토벌</td><td></td></tr>
+<tr id="wallpaper-119"><td>119</td><th scope="row">그 사람의 사랑과 애정</th><td><a href="../quest/xe_hr.htm#lCFC5">신발견!? 고대의 수렵 기술!</a></td><td></td></tr>
+<tr id="wallpaper-120"><td>120</td><th scope="row">샤가르마가라</th><td>샤가르마가라 100마리 토벌</td><td></td></tr>
+<tr id="wallpaper-121"><td>121</td><th scope="row">NieR:Automata</th><td><a href="../quest/ev_hr.htm#l9D1D">제1차 차차브 토벌작전</a></td><td>리버럴</td></tr>
+<tr id="wallpaper-122"><td>122</td><th scope="row">2B·9S·포드</th><td><a href="../quest/ev_hr.htm#l9D1F">제2차 차차브 토벌작전</a></td><td>리버럴</td></tr>
+<tr id="wallpaper-123"><td>123</td><th scope="row">에밀</th><td><a href="../quest/ev_hr.htm#l9D20">최종 차차브 토벌작전</a></td><td>리버럴</td></tr>
+<tr id="wallpaper-124"><td>124</td><th scope="row">엘제리온</th><td>엘제리온 100마리 토벌</td><td></td></tr>
+<tr id="wallpaper-125"><td>125</td><th scope="row">아마츠마가츠치</th><td>아마츠마가츠치 100마리 토벌</td><td></td></tr>
+<tr id="wallpaper-126"><td>126</td><th scope="row">Fate/EXTELLA</th><td><a href="../quest/xe_hr.htm#l9D24">백은갑옷·체험 퀘스트</a><br>또는 <a href="../quest/xe_hr.htm#l9D25">장미무도복·체험 퀘스트</a></td><td></td></tr>
+<tr id="wallpaper-127"><td>127</td><th scope="row">하츠네 미쿠 콜라보</th><td><a href="../quest/xe_hr.htm#l9D26">하츠네 미쿠가 되어 춤추자</a></td><td></td></tr>
+<tr id="wallpaper-128"><td>128</td><th scope="row">격돌! 최강의 아수종!</th><td><a href="../quest/xe_hr.htm#lCFF0">사랑받는 모스와 헌터와</a> · 성공 보상</td><td></td></tr>
+<tr id="wallpaper-129"><td>129</td><th scope="row">내가 본 마지막 광경</th><td><a href="../quest/xe_hr.htm#lCFF0">사랑받는 모스와 헌터와</a> · 실패 보상</td><td></td></tr>
+<tr id="wallpaper-130"><td>130</td><th scope="row">Fate/Apocrypha</th><td><a href="../quest/xe_hr.htm#l9D27">암석의 용 토벌[룰러]</a><br>또는 <a href="../quest/xe_hr.htm#l9D28">암석의 용 토벌[적의 세이버]</a><br>또는 <a href="../quest/xe_hr.htm#l9D29">암석의 용 토벌[흑의 세이버]</a><br>또는 <a href="../quest/xe_hr.htm#l9D2A">암석의 용 토벌[흑의 라이더]</a></td><td></td></tr>
+<tr id="wallpaper-131"><td>131</td><th scope="row">셀레기오스</th><td>셀레기오스 100마리 수렵</td><td></td></tr>
+<tr id="wallpaper-132"><td>132</td><th scope="row">Imperial SaGa</th><td><a href="../quest/xe_hr.htm#l9D2D">모험가의 앞길을 가로막는 자</a><br>또는 <a href="../quest/xe_hr.htm#l9D2E">사랑스러운 공주의 도전</a></td><td></td></tr>
+<tr id="wallpaper-133"><td>133</td><th scope="row">보가바도름</th><td>보가바도름 100마리 토벌</td><td></td></tr>
+<tr id="wallpaper-134"><td>134</td><th scope="row">랏피</th><td><a href="../quest/ev_hr.htm#l9D2F">랏피와 놀자</a> · 서브A</td><td>머시풀</td></tr>
+<tr id="wallpaper-135"><td>135</td><th scope="row">PSO2</th><td><a href="../quest/ev_hr.htm#l9D2F">랏피와 놀자</a> · 메인 목표</td><td>머시풀</td></tr>
+<tr id="wallpaper-136"><td>136</td><th scope="row">록맨11_A</th><td><a href="../quest/ev_hr.htm#l9D30">운명의 톱니바퀴!!</a> · 메인 목표</td><td></td></tr>
+<tr id="wallpaper-137"><td>137</td><th scope="row">록맨11_B</th><td><a href="../quest/ev_hr.htm#l9D30">운명의 톱니바퀴!!</a> · 서브A</td><td></td></tr>
+</tbody>
+</table>
+<p><small>DOS로부터의 사양도 있음, 프론티어에서는 취득할 수 없는 벽지가 있습니다</small></p>
 <hr>
-<h1>개인 벽지와 채팅 액션</h1>
-<p>한국어판 운영 서버 기준 (2026년 12월 4일). 벽지는 <strong>개인 스테이터스 → 배경화면 편집</strong>, 감정표현은 <strong>채팅 메뉴 → 액션</strong>에서 확인할 수 있습니다.</p>
-<nav aria-label="이 페이지의 목차">
-<a href="#event-wallpapers">이벤트 벽지</a>
-<a href="#standard-wallpapers">기본·진행 벽지</a>
-<a href="#hunt-wallpapers">수렵 벽지</a>
-<a href="#hidden-wallpapers">선택할 수 없는 벽지</a>
-<a href="#chat-actions">채팅 액션</a>
-</nav>
-<hr>
-<h2 id="event-wallpapers">이벤트 벽지 (15종)</h2>
-<p>표에 적힌 월드에서 <strong>기간 한정 퀘스트 → 이벤트 퀘스트</strong>를 확인하세요. 브레이브의 아래 퀘스트는 상시 등록되어 있습니다. 스트롱은 피안도, 리버럴은 니어, 머시풀은 PSO2가 열리는 월드입니다.</p>
-<table class="events" border="1" cellspacing="0" cellpadding="3">
-<thead><tr><th scope="col">벽지</th><th scope="col">월드·퀘스트</th><th scope="col">해금 조건</th></tr></thead>
-<tbody>
-<tr id="wallpaper-119"><th scope="row">그 사람의 사랑과 애정</th><td>브레이브<br><a href="../quest/xe_hr.htm#lCFC5">신발견!? 고대의 수렵 기술!</a> <small>(53189)</small></td><td>HR1. 아이템을 비우고 출발해 산나물 할아버지의 질문에 답하고 호감도를 최대로 올립니다. <small><a href="https://wikiwiki.jp/nenaiko/%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88/%E6%96%B0%E7%99%BA%E8%A6%8B%21%3F%E5%8F%A4%E4%BB%A3%E3%81%AE%E7%8B%A9%E7%8C%9F%E6%8A%80%E8%A1%93%21">일본 기록</a></small></td></tr>
-<tr id="wallpaper-128"><th scope="row">격돌! 최강의 아수종!</th><td>브레이브<br><a href="../quest/xe_hr.htm#lCFF0">사랑받는 모스와 헌터와</a> <small>(53232)</small></td><td>HR1. 아이템을 비우고 출발해 1번 구역의 거대 모스를 토벌합니다. 성공 보상입니다. <small><a href="https://wikiwiki.jp/nenaiko/%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88/%E3%82%A8%E3%82%A4%E3%83%97%E3%83%AA%E3%83%AB%E3%83%95%E3%83%BC%E3%83%AB%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88">일본 기록</a></small></td></tr>
-<tr id="wallpaper-129"><th scope="row">내가 본 마지막 광경</th><td>브레이브<br><a href="../quest/xe_hr.htm#lCFF0">사랑받는 모스와 헌터와</a> <small>(53232)</small></td><td>HR1. 아이템을 비우고 출발해 1번 구역에서 레전드 라스터들에게 쓰러집니다. 실패 보상입니다. <small><a href="https://wikiwiki.jp/nenaiko/%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88/%E3%82%A8%E3%82%A4%E3%83%97%E3%83%AA%E3%83%AB%E3%83%95%E3%83%BC%E3%83%AB%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88">일본 기록</a></small></td></tr>
-<tr id="wallpaper-127"><th scope="row">하츠네 미쿠 콜라보</th><td>브레이브<br><a href="../quest/xe_hr.htm#l9D26">하츠네 미쿠가 되어 춤추자</a> <small>(40230)</small></td><td>HR1. 무기를 넣고 정상에서 엘페와 춤춥니다. 엘페를 토벌하면 실패합니다. <small><a href="https://blog.ja.playstation.com/2017/11/08/20171108-mhfz/">일본 기록</a></small></td></tr>
-<tr id="wallpaper-126"><th scope="row">Fate/EXTELLA</th><td>브레이브<br><a href="../quest/xe_hr.htm#l9D24">백은갑옷·체험 퀘스트</a> <small>(40228)</small><br><a href="../quest/xe_hr.htm#l9D25">장미무도복·체험 퀘스트</a> <small>(40229)</small></td><td>HR1. 성별에 맞는 체험 퀘스트에서 리오레이아 1마리를 수렵합니다. <small><a href="https://blog.ja.playstation.com/?p=3316">일본 기록</a></small></td></tr>
-<tr id="wallpaper-130"><th scope="row">Fate/Apocrypha</th><td>브레이브<br><a href="../quest/xe_hr.htm#l9D27">암석의 용 토벌[룰러]</a> <small>(40231)</small><br><a href="../quest/xe_hr.htm#l9D28">암석의 용 토벌[적의 세이버]</a> <small>(40232)</small><br><a href="../quest/xe_hr.htm#l9D29">암석의 용 토벌[흑의 세이버]</a> <small>(40233)</small><br><a href="../quest/xe_hr.htm#l9D2A">암석의 용 토벌[흑의 라이더]</a> <small>(40234)</small></td><td>수주 HR17, 참가 HR15. 네 퀘스트 중 하나에서 그라비모스 1마리를 토벌합니다. <small><a href="https://bullspower.blog.fc2.com/blog-entry-776.html">일본 기록</a></small></td></tr>
-<tr id="wallpaper-132"><th scope="row">Imperial SaGa</th><td>브레이브<br><a href="../quest/xe_hr.htm#l9D2D">모험가의 앞길을 가로막는 자</a> <small>(40237)</small><br><a href="../quest/xe_hr.htm#l9D2E">사랑스러운 공주의 도전</a> <small>(40238)</small></td><td>HR1. 사가 2차 콜라보의 성별별 1인 퀘스트에서 플레임 타이란트를 한 번 토벌합니다. <small><a href="https://shiro-kishi.bbs.fc2.com/?act=reply&amp;tid=7162943">일본 기록</a></small></td></tr>
-<tr id="wallpaper-136"><th scope="row">록맨11_A</th><td>브레이브<br><a href="../quest/ev_hr.htm#l9D30">운명의 톱니바퀴!!</a> <small>(40240)</small></td><td>HR100. 아이템을 비우고 출발해 메인 목표인 킹차차브를 토벌합니다. <small><a href="https://byuwasoku.hatenablog.com/entry/2018/11/24/130000">일본 기록</a></small></td></tr>
-<tr id="wallpaper-137"><th scope="row">록맨11_B</th><td>브레이브<br><a href="../quest/ev_hr.htm#l9D30">운명의 톱니바퀴!!</a> <small>(40240)</small></td><td>HR100. 아이템을 비우고 출발해 아이루 10마리를 토벌해 서브A를 달성합니다. <small><a href="https://byuwasoku.hatenablog.com/entry/2018/11/24/130000">일본 기록</a></small></td></tr>
-<tr id="wallpaper-117"><th scope="row">피안도 콜라보</th><td>스트롱<br><a href="../quest/xe_hr.htm#l9D19">그 섬의 이름은 피안도</a> <small>(40217)</small></td><td>라스터 주점에서 코트를 입은 남자에게 엔진 키를 받아 어인형 사귀를 격퇴합니다. 총 10회 클리어해야 하며, 매회 엔진 키를 다시 받습니다. <small><a href="https://w.atwiki.jp/giurasu/pages/1405.html">일본 기록</a></small></td></tr>
-<tr id="wallpaper-121"><th scope="row">NieR:Automata</th><td>리버럴<br><a href="../quest/ev_hr.htm#l9D1D">제1차 차차브 토벌작전</a> <small>(40221)</small> / <a href="../quest/ev_hr.htm#l9D21">성별별 판본</a> <small>(40225)</small></td><td>라스터 주점의 요르하 부대원에게 의뢰서①을 받고 1차 작전을 클리어합니다. <small><a href="https://blog.livedoor.jp/zekki0408/archives/1073848236.html">일본 기록</a></small></td></tr>
-<tr id="wallpaper-122"><th scope="row">2B·9S·포드</th><td>리버럴<br><a href="../quest/ev_hr.htm#l9D1F">제2차 차차브 토벌작전</a> <small>(40223)</small> / <a href="../quest/ev_hr.htm#l9D22">성별별 판본</a> <small>(40226)</small></td><td>1차 보수인 의뢰서②로 2차 작전을 수주합니다. 사막의 장치를 풀고 클리어합니다. <small><a href="https://otomoneko.hatenablog.com/entry/2017/04/20/094334">일본 기록</a></small></td></tr>
-<tr id="wallpaper-123"><th scope="row">에밀</th><td>리버럴<br><a href="../quest/ev_hr.htm#l9D20">최종 차차브 토벌작전</a> <small>(40224)</small> / <a href="../quest/ev_hr.htm#l9D23">성별별 판본</a> <small>(40227)</small></td><td>2차 보수인 의뢰서③으로 최종 작전을 수주합니다. 늪지의 장치를 풀고 클리어합니다. <small><a href="https://otomoneko.hatenablog.com/entry/2017/04/20/094334">일본 기록</a></small></td></tr>
-<tr id="wallpaper-135"><th scope="row">PSO2</th><td>머시풀<br><a href="../quest/ev_hr.htm#l9D2F">랏피와 놀자</a> <small>(40239)</small></td><td>HR1. 5번 구역의 랏피들 곁에서 기본 액션 ‘춤추기’를 사용해 메인을 달성합니다. <small><a href="https://w.atwiki.jp/giurasu/pages/1533.html">일본 기록</a></small></td></tr>
-<tr id="wallpaper-134"><th scope="row">랏피</th><td>머시풀<br><a href="../quest/ev_hr.htm#l9D2F">랏피와 놀자</a> <small>(40239)</small></td><td>HR1. 랏피가 떨어뜨린 노란 깃털 1개를 납품해 서브A를 달성합니다. <small><a href="https://w.atwiki.jp/giurasu/pages/1533.html">일본 기록</a></small></td></tr>
-</tbody>
-</table>
-<p>산나물 할아버지 퀘스트는 <strong>53189</strong>가 게시됩니다. 같은 제목의 53211은 보수 구성이 다른 판본으로 현재 수주 목록에 없습니다.</p>
-<h2 id="standard-wallpapers">기본·진행 벽지 (11종)</h2>
-<table border="1" cellspacing="0" cellpadding="3">
-<thead><tr><th scope="col">벽지</th><th scope="col">해금 조건</th></tr></thead>
-<tbody>
-<tr id="wallpaper-1"><th scope="row">심플 패턴１</th><td>처음부터 선택 가능</td></tr>
-<tr id="wallpaper-2"><th scope="row">심플 패턴２</th><td>처음부터 선택 가능</td></tr>
-<tr id="wallpaper-3"><th scope="row">심플 패턴３</th><td>처음부터 선택 가능</td></tr>
-<tr id="wallpaper-4"><th scope="row">다같이 한숨 돌리기</th><td>처음부터 선택 가능</td></tr>
-<tr id="wallpaper-5"><th scope="row">헌터들의 잔치</th><td>처음부터 선택 가능</td></tr>
-<tr id="wallpaper-6"><th scope="row">푸기의 풍경</th><td>처음부터 선택 가능</td></tr>
-<tr id="wallpaper-7"><th scope="row">구쿠의 풍경</th><td><a href="../mygarden/gook-doc.htm">마이 가든에서 구쿠를 얻으면</a> 해금</td></tr>
-<tr id="wallpaper-8"><th scope="row">호르크의 풍경</th><td>처음부터 선택 가능</td></tr>
-<tr id="wallpaper-9"><th scope="row">아이루</th><td>처음부터 선택 가능</td></tr>
-<tr id="wallpaper-10"><th scope="row">헌터의 증표</th><td>처음부터 선택 가능</td></tr>
-<tr id="wallpaper-11"><th scope="row">G급 헌터의 증표</th><td>G급 헌터로 인정받으면 해금</td></tr>
-</tbody>
-</table>
-<h2 id="hunt-wallpapers">수렵 벽지 (101종)</h2>
-<p>조건에 해당하는 몬스터의 누적 수렵·토벌 기록을 채우면 선택할 수 있습니다. 몬스터 정보 등록에 책이 필요한 대상은 해당 몬스터의 서도 등록해야 합니다. <a href="https://wikiwiki.jp/nenaiko/%E3%82%A2%E3%82%A4%E3%83%86%E3%83%A0/%E2%97%8B%E2%97%8B%E3%81%AE%E6%9B%B8">일본 몬스터의 서 안내</a></p>
-<p>포로쿠루루를 1마리 수렵하면 <a href="#wallpaper-94">울키</a>, 100마리 수렵하면 <a href="#wallpaper-95">포로쿠루루</a> 벽지가 열립니다. 조건을 모두 충족하면 두 장을 선택할 수 있습니다. 수렵 예시는 G급 프론티어의 <a href="../quest/ft_gr.htm#lD463">백화의 땅에 내려앉은 화봉조</a> <small>(54371)</small>입니다.</p>
-<table border="1" cellspacing="0" cellpadding="3">
-<thead><tr><th scope="col">벽지</th><th scope="col">해금 조건</th></tr></thead>
-<tbody>
-<tr id="wallpaper-12"><th scope="row">도스람포스</th><td>도스람포스 100마리 수렵</td></tr>
-<tr id="wallpaper-13"><th scope="row">도스게네포스</th><td>도스게네포스 100마리 수렵</td></tr>
-<tr id="wallpaper-14"><th scope="row">도스이오스</th><td>도스이오스 100마리 수렵</td></tr>
-<tr id="wallpaper-15"><th scope="row">얀쿡크</th><td>얀쿡크 100마리 수렵</td></tr>
-<tr id="wallpaper-16"><th scope="row">얀쿡크 아종</th><td>얀쿡크 아종 100마리 수렵</td></tr>
-<tr id="wallpaper-17"><th scope="row">얀가루루가</th><td>얀가루루가 100마리 수렵</td></tr>
-<tr id="wallpaper-18"><th scope="row">게리오스</th><td>게리오스 100마리 수렵</td></tr>
-<tr id="wallpaper-19"><th scope="row">게리오스 아종</th><td>게리오스아종 100마리 수렵</td></tr>
-<tr id="wallpaper-20"><th scope="row">히프노크</th><td>히프노크 100마리 수렵</td></tr>
-<tr id="wallpaper-21"><th scope="row">히프노크 번식기</th><td>히프노크번식기 100마리 수렵</td></tr>
-<tr id="wallpaper-22"><th scope="row">히프노크 희소종</th><td>히프노크희소종 100마리 수렵</td></tr>
-<tr id="wallpaper-23"><th scope="row">리오레이아</th><td>리오레이아 100마리 수렵</td></tr>
-<tr id="wallpaper-24"><th scope="row">리오레이아 아종</th><td>리오레이아아종 100마리 수렵</td></tr>
-<tr id="wallpaper-25"><th scope="row">리오레이아 희소종</th><td>리오레이아희소종 100마리 수렵</td></tr>
-<tr id="wallpaper-26"><th scope="row">리오레우스</th><td>리오레우스 100마리 수렵</td></tr>
-<tr id="wallpaper-27"><th scope="row">리오레우스 아종</th><td>리오레우스아종 100마리 수렵</td></tr>
-<tr id="wallpaper-28"><th scope="row">리오레우스 희소종</th><td>리오레우스희소종 100마리 수렵</td></tr>
-<tr id="wallpaper-29"><th scope="row">푸루푸루</th><td>푸루푸루 100마리 수렵</td></tr>
-<tr id="wallpaper-30"><th scope="row">푸루푸루 아종</th><td>푸루푸루아종 100마리 수렵</td></tr>
-<tr id="wallpaper-31"><th scope="row">바살모스</th><td>바살모스 100마리 수렵</td></tr>
-<tr id="wallpaper-32"><th scope="row">그라비모스</th><td>그라비모스 100마리 수렵</td></tr>
-<tr id="wallpaper-33"><th scope="row">그라비모스 아종</th><td>그라비모스아종 100마리 수렵</td></tr>
-<tr id="wallpaper-34"><th scope="row">모노블로스</th><td>모노블로스 100마리 수렵</td></tr>
-<tr id="wallpaper-35"><th scope="row">모노블로스 아종</th><td>모노블로스아종 100마리 수렵</td></tr>
-<tr id="wallpaper-36"><th scope="row">디아블로스</th><td>디아블로스 100마리 수렵</td></tr>
-<tr id="wallpaper-37"><th scope="row">디아블로스 아종</th><td>디아블로스아종 100마리 수렵</td></tr>
-<tr id="wallpaper-39"><th scope="row">티가렉스</th><td>티가렉스 100마리 수렵</td></tr>
-<tr id="wallpaper-40"><th scope="row">에스피나스</th><td>에스피나스 100마리 수렵</td></tr>
-<tr id="wallpaper-41"><th scope="row">에스피나스 아종</th><td>에스피나스아종 100마리 수렵</td></tr>
-<tr id="wallpaper-42"><th scope="row">에스피나스 희소종</th><td>에스피나스희소종 100마리 수렵</td></tr>
-<tr id="wallpaper-43"><th scope="row">벨큐로스</th><td>벨큐로스 100마리 수렵</td></tr>
-<tr id="wallpaper-44"><th scope="row">파리아푸리아</th><td>파리아푸리아 100마리 수렵</td></tr>
-<tr id="wallpaper-45"><th scope="row">듀라가우아</th><td>듀라가우아 100마리 수렵</td></tr>
-<tr id="wallpaper-46"><th scope="row">그렌제블</th><td>그렌제블 100마리 수렵</td></tr>
-<tr id="wallpaper-47"><th scope="row">도스팽고</th><td>도스팽고 100마리 수렵</td></tr>
-<tr id="wallpaper-48"><th scope="row">바바콩가</th><td>바바콩가 100마리 수렵</td></tr>
-<tr id="wallpaper-49"><th scope="row">도도블랑고</th><td>도도블랑고 100마리 수렵</td></tr>
-<tr id="wallpaper-50"><th scope="row">라잔</th><td>라잔 100마리 수렵</td></tr>
-<tr id="wallpaper-51"><th scope="row">카무·올가론</th><td>카무·올가론 100마리 수렵</td></tr>
-<tr id="wallpaper-52"><th scope="row">노노·올가론</th><td>노노·올가론 100마리 수렵</td></tr>
-<tr id="wallpaper-53"><th scope="row">고고모아</th><td>고고모아 100마리 수렵</td></tr>
-<tr id="wallpaper-54"><th scope="row">다이묘자자미</th><td>다이묘자자미 100마리 수렵</td></tr>
-<tr id="wallpaper-55"><th scope="row">쇼군기자미</th><td>쇼군기자미 100마리 수렵</td></tr>
-<tr id="wallpaper-57"><th scope="row">아크라·바심</th><td>아크라·바심 100마리 토벌</td></tr>
-<tr id="wallpaper-58"><th scope="row">아크라·제비아</th><td>아크라·제비아 100마리 토벌</td></tr>
-<tr id="wallpaper-59"><th scope="row">타이쿤자무자</th><td>타이쿤자무자 100마리 수렵</td></tr>
-<tr id="wallpaper-60"><th scope="row">가노토토스</th><td>가노토토스 100마리 수렵</td></tr>
-<tr id="wallpaper-61"><th scope="row">가노토토스 아종</th><td>가노토토스아종 100마리 수렵</td></tr>
-<tr id="wallpaper-62"><th scope="row">볼가노스</th><td>볼가노스 100마리 수렵</td></tr>
-<tr id="wallpaper-63"><th scope="row">볼가노스 아종</th><td>볼가노스 아종 100마리 수렵</td></tr>
-<tr id="wallpaper-64"><th scope="row">도스가레오스</th><td>도스가레오스 100마리 수렵</td></tr>
-<tr id="wallpaper-65"><th scope="row">아비올그</th><td>아비올그 100마리 수렵</td></tr>
-<tr id="wallpaper-66"><th scope="row">오나즈치</th><td>오나즈치 100마리 토벌</td></tr>
-<tr id="wallpaper-67"><th scope="row">키린</th><td>키린 100마리 토벌</td></tr>
-<tr id="wallpaper-68"><th scope="row">크샬다오라</th><td>크샬다오라 100마리 토벌</td></tr>
-<tr id="wallpaper-70"><th scope="row">테오·테스카토르</th><td>테오·테스카토르 100마리 토벌</td></tr>
-<tr id="wallpaper-71"><th scope="row">나나·테스카토리</th><td>나나·테스카토리 100마리 토벌</td></tr>
-<tr id="wallpaper-75"><th scope="row">라오샨룽</th><td>라오샨룽 100마리 토벌</td></tr>
-<tr id="wallpaper-76"><th scope="row">라오샨룽 아종</th><td>라오샨룽 아종 100마리 토벌</td></tr>
-<tr id="wallpaper-78"><th scope="row">루코디오라</th><td>루코디오라 100마리 토벌</td></tr>
-<tr id="wallpaper-79"><th scope="row">포카라돈</th><td>포카라돈 100마리 수렵</td></tr>
-<tr id="wallpaper-80"><th scope="row">파르노크</th><td>파르노크 100마리 수렵</td></tr>
-<tr id="wallpaper-81"><th scope="row">휴지키키</th><td>휴지키키 100마리 수렵</td></tr>
-<tr id="wallpaper-82"><th scope="row">미드가론</th><td>미드가론 100마리 수렵</td></tr>
-<tr id="wallpaper-83"><th scope="row">아놀파티스</th><td>아놀파티스 100마리 수렵</td></tr>
-<tr id="wallpaper-84"><th scope="row">기어올그</th><td>기어올그 100마리 수렵</td></tr>
-<tr id="wallpaper-86"><th scope="row">레비디오라</th><td>레비디오라 100마리 토벌</td></tr>
-<tr id="wallpaper-88"><th scope="row">샨티엔</th><td>샨티엔 100마리 토벌</td></tr>
-<tr id="wallpaper-90"><th scope="row">바루라갈</th><td>바루라갈 100마리 수렵</td></tr>
-<tr id="wallpaper-91"><th scope="row">제르레우스</th><td>제르레우스 100마리 토벌</td></tr>
-<tr id="wallpaper-92"><th scope="row">고우갈프</th><td>고우갈프 100마리 수렵</td></tr>
-<tr id="wallpaper-93"><th scope="row">메라기나스</th><td>메라기나스 100마리 토벌</td></tr>
-<tr id="wallpaper-94"><th scope="row">울키</th><td>포로쿠루루 1마리 수렵</td></tr>
-<tr id="wallpaper-95"><th scope="row">포로쿠루루</th><td>포로쿠루루 100마리 수렵</td></tr>
-<tr id="wallpaper-96"><th scope="row">디오렉스</th><td>디오렉스 100마리 토벌</td></tr>
-<tr id="wallpaper-97"><th scope="row">갈바다오라</th><td>갈바다오라 100마리 토벌</td></tr>
-<tr id="wallpaper-98"><th scope="row">이나가미</th><td>이나가미 100마리 토벌</td></tr>
-<tr id="wallpaper-99"><th scope="row">포볼바룸</th><td>포볼바룸 100마리 토벌</td></tr>
-<tr id="wallpaper-100"><th scope="row">바르사블로스</th><td>바르사블로스 100마리 토벌</td></tr>
-<tr id="wallpaper-101"><th scope="row">그레아도모스</th><td>그레아도모스 100마리 토벌</td></tr>
-<tr id="wallpaper-102"><th scope="row">하루도메르그</th><td>하루도메르그 100마리 토벌</td></tr>
-<tr id="wallpaper-103"><th scope="row">진오우거</th><td>진오우거 100마리 수렵</td></tr>
-<tr id="wallpaper-104"><th scope="row">가스라바즈라</th><td>가스라바즈라 100마리 수렵</td></tr>
-<tr id="wallpaper-105"><th scope="row">이블조</th><td>이블조 100마리 수렵</td></tr>
-<tr id="wallpaper-106"><th scope="row">브라키디오스</th><td>브라키디오스 100마리 수렵</td></tr>
-<tr id="wallpaper-107"><th scope="row">토리도쿠레스</th><td>토리도쿠레스 100마리 수렵</td></tr>
-<tr id="wallpaper-108"><th scope="row">벨리오로스</th><td>벨리오로스 100마리 수렵</td></tr>
-<tr id="wallpaper-109"><th scope="row">토아·테스카토라</th><td>토아·테스카토라 100마리 토벌</td></tr>
-<tr id="wallpaper-110"><th scope="row">우라간킨</th><td>우라간킨 100마리 수렵</td></tr>
-<tr id="wallpaper-111"><th scope="row">관조룸</th><td>관조룸 100마리 토벌</td></tr>
-<tr id="wallpaper-112"><th scope="row">나르가쿠르가</th><td>나르가쿠르가 100마리 수렵</td></tr>
-<tr id="wallpaper-113"><th scope="row">진오우거 아종</th><td>진오우거 아종 100마리 수렵</td></tr>
-<tr id="wallpaper-114"><th scope="row">보쟌</th><td>보쟌 100마리 토벌</td></tr>
-<tr id="wallpaper-115"><th scope="row">제나세리스</th><td>제나세리스 100마리 수렵</td></tr>
-<tr id="wallpaper-116"><th scope="row">고어·마가라</th><td>고어·마가라 100마리 수렵</td></tr>
-<tr id="wallpaper-118"><th scope="row">케오알볼</th><td>케오알볼 100마리 토벌</td></tr>
-<tr id="wallpaper-120"><th scope="row">샤가르마가라</th><td>샤가르마가라 100마리 토벌</td></tr>
-<tr id="wallpaper-124"><th scope="row">엘제리온</th><td>엘제리온 100마리 토벌</td></tr>
-<tr id="wallpaper-125"><th scope="row">아마츠마가츠치</th><td>아마츠마가츠치 100마리 토벌</td></tr>
-<tr id="wallpaper-131"><th scope="row">셀레기오스</th><td>셀레기오스 100마리 수렵</td></tr>
-<tr id="wallpaper-133"><th scope="row">보가바도름</th><td>보가바도름 100마리 토벌</td></tr>
-</tbody>
-</table>
-<h2 id="hidden-wallpapers">선택할 수 없는 벽지 데이터 (11항목)</h2>
-<table border="1" cellspacing="0" cellpadding="3">
-<thead><tr><th scope="col">벽지</th><th scope="col">번호</th><th scope="col">선택할 수 없는 이유</th></tr></thead>
-<tbody>
-<tr id="wallpaper-0"><th scope="row">—</th><td>0</td><td>기본 데이터의 0번 항목으로, 편집 목록에서 따로 선택할 수 없습니다.</td></tr>
-<tr id="wallpaper-38"><th scope="row">아캄토름</th><td>38</td><td>‘아캄토름 100마리 수렵’ 문구는 남아 있지만, 클라이언트가 편집 목록에서 숨겨서 횟수를 채워도 선택할 수 없습니다.</td></tr>
-<tr id="wallpaper-56"><th scope="row">센가오렌</th><td>56</td><td>‘센가오렌 100마리 수렵’ 문구는 남아 있지만, 클라이언트가 편집 목록에서 숨겨서 횟수를 채워도 선택할 수 없습니다.</td></tr>
-<tr id="wallpaper-69"><th scope="row">크샬다오라[녹]</th><td>69</td><td>‘크샬다오라[녹슨]100마리 토벌’ 문구는 남아 있지만, 클라이언트가 편집 목록에서 숨겨서 횟수를 채워도 선택할 수 없습니다.</td></tr>
-<tr id="wallpaper-72"><th scope="row">밀라보레아스</th><td>72</td><td>‘밀라보레아스 100마리 토벌’ 문구는 남아 있지만, 클라이언트가 편집 목록에서 숨겨서 횟수를 채워도 선택할 수 없습니다.</td></tr>
-<tr id="wallpaper-73"><th scope="row">홍룡</th><td>73</td><td>‘홍룡 100마리 토벌’ 문구는 남아 있지만, 클라이언트가 편집 목록에서 숨겨서 횟수를 채워도 선택할 수 없습니다.</td></tr>
-<tr id="wallpaper-74"><th scope="row">조룡</th><td>74</td><td>‘조룡 100마리 토벌’ 문구는 남아 있지만, 클라이언트가 편집 목록에서 숨겨서 횟수를 채워도 선택할 수 없습니다.</td></tr>
-<tr id="wallpaper-77"><th scope="row">야마츠카미</th><td>77</td><td>‘야마츠카미 100마리 토벌’ 문구는 남아 있지만, 클라이언트가 편집 목록에서 숨겨서 횟수를 채워도 선택할 수 없습니다.</td></tr>
-<tr id="wallpaper-85"><th scope="row">이름 없는 항목</th><td>85</td><td>클라이언트에 빈 항목으로 남아 있고 편집 목록에서 숨겨집니다.</td></tr>
-<tr id="wallpaper-87"><th scope="row">이름 없는 항목</th><td>87</td><td>클라이언트에 빈 항목으로 남아 있고 편집 목록에서 숨겨집니다.</td></tr>
-<tr id="wallpaper-89"><th scope="row">이름 없는 항목</th><td>89</td><td>클라이언트에 빈 항목으로 남아 있고 편집 목록에서 숨겨집니다.</td></tr>
-</tbody>
-</table>
-<hr>
-<h2 id="chat-actions">채팅 액션</h2>
-<p>액션 메뉴에서 고르거나, 채팅창에 표의 명령을 입력합니다. 추가 액션 42종의 입수 경로를 정리했습니다. 메제페스 13종은 클라이언트 교환표에서 확인했습니다.</p>
-<details>
-<summary>기본 액션 24종 보기 (처음부터 사용 가능)</summary>
-<table border="1" cellspacing="0" cellpadding="3">
-<thead><tr><th scope="col">명령</th><th scope="col">액션</th></tr></thead>
-<tbody>
-<tr id="act-01"><th scope="row"><code>&lt;act01&gt;</code></th><td>손 흔들기</td></tr>
-<tr id="act-02"><th scope="row"><code>&lt;act02&gt;</code></th><td>목례하기</td></tr>
-<tr id="act-03"><th scope="row"><code>&lt;act03&gt;</code></th><td>인사하기</td></tr>
-<tr id="act-04"><th scope="row"><code>&lt;act04&gt;</code></th><td>부르기</td></tr>
-<tr id="act-05"><th scope="row"><code>&lt;act05&gt;</code></th><td>춤추기</td></tr>
-<tr id="act-06"><th scope="row"><code>&lt;act06&gt;</code></th><td>기뻐하기</td></tr>
-<tr id="act-07"><th scope="row"><code>&lt;act07&gt;</code></th><td>끄덕이기</td></tr>
-<tr id="act-08"><th scope="row"><code>&lt;act08&gt;</code></th><td>박수치기</td></tr>
-<tr id="act-09"><th scope="row"><code>&lt;act09&gt;</code></th><td>도발하기</td></tr>
-<tr id="act-10"><th scope="row"><code>&lt;act10&gt;</code></th><td>심통내기</td></tr>
-<tr id="act-11"><th scope="row"><code>&lt;act11&gt;</code></th><td>고개 젓기</td></tr>
-<tr id="act-12"><th scope="row"><code>&lt;act12&gt;</code></th><td>OTL</td></tr>
-<tr id="act-13"><th scope="row"><code>&lt;act13&gt;</code></th><td>관심끌기</td></tr>
-<tr id="act-14"><th scope="row"><code>&lt;act14&gt;</code></th><td>목례하기2</td></tr>
-<tr id="act-15"><th scope="row"><code>&lt;act15&gt;</code></th><td>경례하기</td></tr>
-<tr id="act-16"><th scope="row"><code>&lt;act16&gt;</code></th><td>양반다리</td></tr>
-<tr id="act-17"><th scope="row"><code>&lt;act17&gt;</code></th><td>드러눕기</td></tr>
-<tr id="act-18"><th scope="row"><code>&lt;act18&gt;</code></th><td>크게웃기</td></tr>
-<tr id="act-19"><th scope="row"><code>&lt;act19&gt;</code></th><td>운동하기</td></tr>
-<tr id="act-20"><th scope="row"><code>&lt;act20&gt;</code></th><td>준비자세</td></tr>
-<tr id="act-21"><th scope="row"><code>&lt;act21&gt;</code></th><td>도발하기2</td></tr>
-<tr id="act-22"><th scope="row"><code>&lt;act22&gt;</code></th><td>떼쓰기</td></tr>
-<tr id="act-23"><th scope="row"><code>&lt;act23&gt;</code></th><td>투명의자</td></tr>
-<tr id="act-24"><th scope="row"><code>&lt;act24&gt;</code></th><td>애교떨기</td></tr>
-</tbody>
-</table>
-</details>
-<h3 id="kaiji">카이지 한정 가위바위보</h3>
-<p>신시어의 라스터 주점에서 카이지에게 1만 페리카를 받고 <a href="../quest/xe_hr.htm#l9D17">엔도 금융으로 가는 길</a> <small>(40215)</small> 퀘스트를 클리어합니다. 주점의 한정 가위바위보에서 카드를 모두 소진하고 정산합니다. 별 3~4개면 버둥버둥, 5개 이상이면 무릎 꿇기와 버둥버둥을 함께 얻습니다. <a href="https://w.atwiki.jp/giurasu/pages/1368.html">일본 이벤트 기록</a></p>
-<h3 id="jungle">춤추기2와 길드 훈장 메달</h3>
-<p>브레이브의 HR 이벤트 <a href="../quest/ev_hr.htm#lCFD8">밀림에서의 탈출</a> <small>(53208)</small> 퀘스트는 HR2부터 수주할 수 있습니다. 게리오스에게서 「지급품의 일부」를 갈무리한 뒤, 갖고 있는 상태로 지도를 납품해야 춤추기2를 얻습니다. <a href="https://wikiwiki.jp/nenaiko/%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88/%E5%AF%86%E6%9E%97%E3%81%8B%E3%82%89%E3%81%AE%E8%84%B1%E5%87%BA">일본 퀘스트 공략</a></p>
-<p>수련도 보너스 스테이지에서 길드 훈장 메달을 얻고, 광장의 수련도 접수에서 미회수 메달을 수령합니다. 그 접수의 <a href="../shop/tenromedal.htm">길드 훈장 메달 교환</a>에서 각 150개로 27종을 배울 수 있으며, 춤추기2도 포함됩니다. 수련도P와 길드 훈장 메달은 서로 다른 재화입니다.</p>
-<h3 id="mezefes">메제페스 전용 경품 (13종)</h3>
-<p>팬시·플레저의 메제페스 광장에서 <strong>포인트 교환소 → 포인트 교환 → 메제페스 전용</strong>으로 들어갑니다. 채팅 액션 지침서는 각각 2,000 페스 포인트(FP)입니다. 한국어판 빌드 원본의 <code>mhfmfd.bin</code>에서 13종을 모두 확인했습니다. <a href="../shop/mezefes.htm">경품 전체 목록</a> · <a href="https://w.atwiki.jp/giurasu/pages/1514.html">일본 교환 기록</a></p>
-<h3 id="extra-actions">추가 액션 (42종)</h3>
+<h2 id="chat-actions">채팅 액션 (66종)</h2>
 <table class="actions" border="1" cellspacing="0" cellpadding="3">
-<thead><tr><th scope="col">명령</th><th scope="col">액션·지침서</th><th scope="col">입수 조건</th><th scope="col">운영 상태</th></tr></thead>
+<thead><tr><th scope="col">명령</th><th scope="col">액션·지침서</th><th scope="col">입수 방법</th><th scope="col">진행가능 월드</th></tr></thead>
 <tbody>
-<tr id="act-25"><th scope="row"><code>&lt;act25&gt;</code></th><td>프라우1<br><small><a href="../sozai/sozai.htm?2BA3">따라하기·쌍검Ⅰ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td>입수 가능</td></tr>
-<tr id="act-26"><th scope="row"><code>&lt;act26&gt;</code></th><td>기넬1<br><small><a href="../sozai/sozai.htm?2BA4">따라하기·해머Ⅰ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td>입수 가능</td></tr>
-<tr id="act-27"><th scope="row"><code>&lt;act27&gt;</code></th><td>칠카1<br><small><a href="../sozai/sozai.htm?2B91">따라하기·피리Ⅰ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td>입수 가능</td></tr>
-<tr id="act-28"><th scope="row"><code>&lt;act28&gt;</code></th><td>에드워드1<br><small><a href="../sozai/sozai.htm?2B92">따라하기·랜스Ⅰ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td>입수 가능</td></tr>
-<tr id="act-29"><th scope="row"><code>&lt;act29&gt;</code></th><td>나타샤1<br><small><a href="../sozai/sozai.htm?2BF2">따라하기·활Ⅰ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td>입수 가능</td></tr>
-<tr id="act-30"><th scope="row"><code>&lt;act30&gt;</code></th><td>타이조1<br><small><a href="../sozai/sozai.htm?2BF3">따라하기·건랜스Ⅰ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td>입수 가능</td></tr>
-<tr id="act-31"><th scope="row"><code>&lt;act31&gt;</code></th><td>플로라1<br><small><a href="../sozai/sozai.htm?2C0E">따라하기·한손검Ⅰ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td>입수 가능</td></tr>
-<tr id="act-32"><th scope="row"><code>&lt;act32&gt;</code></th><td>키스1<br><small><a href="../sozai/sozai.htm?2C0F">따라하기·태도Ⅰ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td>입수 가능</td></tr>
-<tr id="act-33"><th scope="row"><code>&lt;act33&gt;</code></th><td>유웰1<br><small><a href="../sozai/sozai.htm?2C10">따라하기·중노Ⅰ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td>입수 가능</td></tr>
-<tr id="act-34"><th scope="row"><code>&lt;act34&gt;</code></th><td>티아라1<br><small><a href="../sozai/sozai.htm?2E09">따라하기·경노Ⅰ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td>입수 가능</td></tr>
-<tr id="act-35"><th scope="row"><code>&lt;act35&gt;</code></th><td>리아1<br><small><a href="../sozai/sozai.htm?2E0A">따라하기·대검Ⅰ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td>입수 가능</td></tr>
-<tr id="act-36"><th scope="row"><code>&lt;act36&gt;</code></th><td>레일라1<br><small><a href="../sozai/sozai.htm?2E0B">따라하기·천룡곤Ⅰ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td>입수 가능</td></tr>
-<tr id="act-37"><th scope="row"><code>&lt;act37&gt;</code></th><td>프라우2<br><small><a href="../sozai/sozai.htm?1A83">따라하기·쌍검Ⅱ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td>입수 가능</td></tr>
-<tr id="act-38"><th scope="row"><code>&lt;act38&gt;</code></th><td>기넬2<br><small><a href="../sozai/sozai.htm?1A84">따라하기·해머Ⅱ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td>입수 가능</td></tr>
-<tr id="act-39"><th scope="row"><code>&lt;act39&gt;</code></th><td>칠카2<br><small><a href="../sozai/sozai.htm?1A85">따라하기·피리Ⅱ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td>입수 가능</td></tr>
-<tr id="act-40"><th scope="row"><code>&lt;act40&gt;</code></th><td>에드워드2<br><small><a href="../sozai/sozai.htm?1A86">따라하기·랜스Ⅱ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td>입수 가능</td></tr>
-<tr id="act-41"><th scope="row"><code>&lt;act41&gt;</code></th><td>나타샤2<br><small><a href="../sozai/sozai.htm?193F">따라하기·활Ⅱ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td>입수 가능</td></tr>
-<tr id="act-42"><th scope="row"><code>&lt;act42&gt;</code></th><td>티아라2<br><small><a href="../sozai/sozai.htm?1940">따라하기·경노Ⅱ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td>입수 가능</td></tr>
-<tr id="act-43"><th scope="row"><code>&lt;act43&gt;</code></th><td>플로라2<br><small><a href="../sozai/sozai.htm?1941">따라하기·한손검Ⅱ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td>입수 가능</td></tr>
-<tr id="act-44"><th scope="row"><code>&lt;act44&gt;</code></th><td>키스2<br><small><a href="../sozai/sozai.htm?1942">따라하기·태도Ⅱ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td>입수 가능</td></tr>
-<tr id="act-45"><th scope="row"><code>&lt;act45&gt;</code></th><td>유웰2<br><small><a href="../sozai/sozai.htm?3204">따라하기·중노Ⅱ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td>입수 가능</td></tr>
-<tr id="act-46"><th scope="row"><code>&lt;act46&gt;</code></th><td>타이조2<br><small><a href="../sozai/sozai.htm?3205">따라하기·건랜스Ⅱ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td>입수 가능</td></tr>
-<tr id="act-47"><th scope="row"><code>&lt;act47&gt;</code></th><td>리아2<br><small><a href="../sozai/sozai.htm?3206">따라하기·대검Ⅱ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td>입수 가능</td></tr>
-<tr id="act-48"><th scope="row"><code>&lt;act48&gt;</code></th><td>레일라2<br><small><a href="../sozai/sozai.htm?3207">따라하기·천룡곤Ⅱ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td>입수 가능</td></tr>
-<tr id="act-49"><th scope="row"><code>&lt;act49&gt;</code></th><td>무릎 꿇기<br><small><a href="../sozai/sozai.htm?3380">도게자 지침서</a></small></td><td><a href="#kaiji">카이지 한정 가위바위보</a>에서 카드를 모두 소진하고 별 5개 이상인 상태로 정산</td><td>입수 가능</td></tr>
-<tr id="act-50"><th scope="row"><code>&lt;act50&gt;</code></th><td>버둥버둥<br><small><a href="../sozai/sozai.htm?337F">지타지타 지침서</a></small></td><td><a href="#kaiji">카이지 한정 가위바위보</a>에서 카드를 모두 소진하고 별 3개 이상인 상태로 정산</td><td>입수 가능</td></tr>
-<tr id="act-51"><th scope="row"><code>&lt;act51&gt;</code></th><td>춤추기2<br><small><a href="../sozai/sozai.htm?3A2A">따라하기·춤Ⅱ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a><br>또는 <a href="#jungle">「밀림에서의 탈출」의 숨은 조건</a> 달성</td><td>입수 가능</td></tr>
-<tr id="act-52"><th scope="row"><code>&lt;act52&gt;</code></th><td>클로에1<br><small><a href="../sozai/sozai.htm?3A28">따라하기·도끼Ⅰ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td>입수 가능</td></tr>
-<tr id="act-53"><th scope="row"><code>&lt;act53&gt;</code></th><td>클로에2<br><small><a href="../sozai/sozai.htm?3A29">따라하기·도끼Ⅱ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td>입수 가능</td></tr>
-<tr id="act-54"><th scope="row"><code>&lt;act54&gt;</code></th><td>앉기1<br><small><a href="../sozai/sozai.htm?3B6C">따라하기·앉기Ⅰ</a></small></td><td><a href="#mezefes">메제페스 전용 경품</a> 2,000 FP</td><td>교환표 확인</td></tr>
-<tr id="act-55"><th scope="row"><code>&lt;act55&gt;</code></th><td>춤추기3<br><small><a href="../sozai/sozai.htm?3B6D">따라하기·춤Ⅲ</a></small></td><td><a href="#mezefes">메제페스 전용 경품</a> 2,000 FP</td><td>교환표 확인</td></tr>
-<tr id="act-56"><th scope="row"><code>&lt;act56&gt;</code></th><td>춤추기4<br><small><a href="../sozai/sozai.htm?3B6E">따라하기·춤Ⅳ</a></small></td><td><a href="#mezefes">메제페스 전용 경품</a> 2,000 FP</td><td>교환표 확인</td></tr>
-<tr id="act-57"><th scope="row"><code>&lt;act57&gt;</code></th><td>춤추기5<br><small><a href="../sozai/sozai.htm?3B6F">따라하기·춤Ⅴ</a></small></td><td><a href="#mezefes">메제페스 전용 경품</a> 2,000 FP</td><td>교환표 확인</td></tr>
-<tr id="act-58"><th scope="row"><code>&lt;act58&gt;</code></th><td>감사<br><small><a href="../sozai/sozai.htm?3B70">따라하기·감사</a></small></td><td><a href="#mezefes">메제페스 전용 경품</a> 2,000 FP</td><td>교환표 확인</td></tr>
-<tr id="act-59"><th scope="row"><code>&lt;act59&gt;</code></th><td>권유<br><small><a href="../sozai/sozai.htm?3C9C">따라하기·권유</a></small></td><td><a href="#mezefes">메제페스 전용 경품</a> 2,000 FP</td><td>교환표 확인</td></tr>
-<tr id="act-60"><th scope="row"><code>&lt;act60&gt;</code></th><td>에어 노래<br><small><a href="../sozai/sozai.htm?3C9D">따라하기·헛노래</a></small></td><td><a href="#mezefes">메제페스 전용 경품</a> 2,000 FP</td><td>교환표 확인</td></tr>
-<tr id="act-61"><th scope="row"><code>&lt;act61&gt;</code></th><td>에어 탄<br><small><a href="../sozai/sozai.htm?3C9E">따라하기·헛발사</a></small></td><td><a href="#mezefes">메제페스 전용 경품</a> 2,000 FP</td><td>교환표 확인</td></tr>
-<tr id="act-62"><th scope="row"><code>&lt;act62&gt;</code></th><td>아이코<br><small><a href="../sozai/sozai.htm?3C9F">따라하기·맞장구</a></small></td><td><a href="#mezefes">메제페스 전용 경품</a> 2,000 FP</td><td>교환표 확인</td></tr>
-<tr id="act-63"><th scope="row"><code>&lt;act63&gt;</code></th><td>제지<br><small><a href="../sozai/sozai.htm?3CA0">따라하기·제지</a></small></td><td><a href="#mezefes">메제페스 전용 경품</a> 2,000 FP</td><td>교환표 확인</td></tr>
-<tr id="act-64"><th scope="row"><code>&lt;act64&gt;</code></th><td>대화하기<br><small><a href="../sozai/sozai.htm?3FE8">따라하기·말하기</a></small></td><td><a href="#mezefes">메제페스 전용 경품</a> 2,000 FP</td><td>교환표 확인</td></tr>
-<tr id="act-65"><th scope="row"><code>&lt;act65&gt;</code></th><td>춤추기6<br><small><a href="../sozai/sozai.htm?3FE9">따라하기·춤Ⅵ</a></small></td><td><a href="#mezefes">메제페스 전용 경품</a> 2,000 FP</td><td>교환표 확인</td></tr>
-<tr id="act-66"><th scope="row"><code>&lt;act66&gt;</code></th><td>춤추기7<br><small><a href="../sozai/sozai.htm?3FEA">따라하기·춤Ⅶ</a></small></td><td><a href="#mezefes">메제페스 전용 경품</a> 2,000 FP</td><td>교환표 확인</td></tr>
+<tr id="act-01"><th scope="row"><code>&lt;act01&gt;</code></th><td>손 흔들기</td><td>처음부터 사용 가능</td><td></td></tr>
+<tr id="act-02"><th scope="row"><code>&lt;act02&gt;</code></th><td>목례하기</td><td>처음부터 사용 가능</td><td></td></tr>
+<tr id="act-03"><th scope="row"><code>&lt;act03&gt;</code></th><td>인사하기</td><td>처음부터 사용 가능</td><td></td></tr>
+<tr id="act-04"><th scope="row"><code>&lt;act04&gt;</code></th><td>부르기</td><td>처음부터 사용 가능</td><td></td></tr>
+<tr id="act-05"><th scope="row"><code>&lt;act05&gt;</code></th><td>춤추기</td><td>처음부터 사용 가능</td><td></td></tr>
+<tr id="act-06"><th scope="row"><code>&lt;act06&gt;</code></th><td>기뻐하기</td><td>처음부터 사용 가능</td><td></td></tr>
+<tr id="act-07"><th scope="row"><code>&lt;act07&gt;</code></th><td>끄덕이기</td><td>처음부터 사용 가능</td><td></td></tr>
+<tr id="act-08"><th scope="row"><code>&lt;act08&gt;</code></th><td>박수치기</td><td>처음부터 사용 가능</td><td></td></tr>
+<tr id="act-09"><th scope="row"><code>&lt;act09&gt;</code></th><td>도발하기</td><td>처음부터 사용 가능</td><td></td></tr>
+<tr id="act-10"><th scope="row"><code>&lt;act10&gt;</code></th><td>심통내기</td><td>처음부터 사용 가능</td><td></td></tr>
+<tr id="act-11"><th scope="row"><code>&lt;act11&gt;</code></th><td>고개 젓기</td><td>처음부터 사용 가능</td><td></td></tr>
+<tr id="act-12"><th scope="row"><code>&lt;act12&gt;</code></th><td>OTL</td><td>처음부터 사용 가능</td><td></td></tr>
+<tr id="act-13"><th scope="row"><code>&lt;act13&gt;</code></th><td>관심끌기</td><td>처음부터 사용 가능</td><td></td></tr>
+<tr id="act-14"><th scope="row"><code>&lt;act14&gt;</code></th><td>목례하기2</td><td>처음부터 사용 가능</td><td></td></tr>
+<tr id="act-15"><th scope="row"><code>&lt;act15&gt;</code></th><td>경례하기</td><td>처음부터 사용 가능</td><td></td></tr>
+<tr id="act-16"><th scope="row"><code>&lt;act16&gt;</code></th><td>양반다리</td><td>처음부터 사용 가능</td><td></td></tr>
+<tr id="act-17"><th scope="row"><code>&lt;act17&gt;</code></th><td>드러눕기</td><td>처음부터 사용 가능</td><td></td></tr>
+<tr id="act-18"><th scope="row"><code>&lt;act18&gt;</code></th><td>크게웃기</td><td>처음부터 사용 가능</td><td></td></tr>
+<tr id="act-19"><th scope="row"><code>&lt;act19&gt;</code></th><td>운동하기</td><td>처음부터 사용 가능</td><td></td></tr>
+<tr id="act-20"><th scope="row"><code>&lt;act20&gt;</code></th><td>준비자세</td><td>처음부터 사용 가능</td><td></td></tr>
+<tr id="act-21"><th scope="row"><code>&lt;act21&gt;</code></th><td>도발하기2</td><td>처음부터 사용 가능</td><td></td></tr>
+<tr id="act-22"><th scope="row"><code>&lt;act22&gt;</code></th><td>떼쓰기</td><td>처음부터 사용 가능</td><td></td></tr>
+<tr id="act-23"><th scope="row"><code>&lt;act23&gt;</code></th><td>투명의자</td><td>처음부터 사용 가능</td><td></td></tr>
+<tr id="act-24"><th scope="row"><code>&lt;act24&gt;</code></th><td>애교떨기</td><td>처음부터 사용 가능</td><td></td></tr>
+<tr id="act-25"><th scope="row"><code>&lt;act25&gt;</code></th><td>프라우1<br><small><a href="../sozai/sozai.htm?2BA3">따라하기·쌍검Ⅰ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td></td></tr>
+<tr id="act-26"><th scope="row"><code>&lt;act26&gt;</code></th><td>기넬1<br><small><a href="../sozai/sozai.htm?2BA4">따라하기·해머Ⅰ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td></td></tr>
+<tr id="act-27"><th scope="row"><code>&lt;act27&gt;</code></th><td>칠카1<br><small><a href="../sozai/sozai.htm?2B91">따라하기·피리Ⅰ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td></td></tr>
+<tr id="act-28"><th scope="row"><code>&lt;act28&gt;</code></th><td>에드워드1<br><small><a href="../sozai/sozai.htm?2B92">따라하기·랜스Ⅰ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td></td></tr>
+<tr id="act-29"><th scope="row"><code>&lt;act29&gt;</code></th><td>나타샤1<br><small><a href="../sozai/sozai.htm?2BF2">따라하기·활Ⅰ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td></td></tr>
+<tr id="act-30"><th scope="row"><code>&lt;act30&gt;</code></th><td>타이조1<br><small><a href="../sozai/sozai.htm?2BF3">따라하기·건랜스Ⅰ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td></td></tr>
+<tr id="act-31"><th scope="row"><code>&lt;act31&gt;</code></th><td>플로라1<br><small><a href="../sozai/sozai.htm?2C0E">따라하기·한손검Ⅰ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td></td></tr>
+<tr id="act-32"><th scope="row"><code>&lt;act32&gt;</code></th><td>키스1<br><small><a href="../sozai/sozai.htm?2C0F">따라하기·태도Ⅰ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td></td></tr>
+<tr id="act-33"><th scope="row"><code>&lt;act33&gt;</code></th><td>유웰1<br><small><a href="../sozai/sozai.htm?2C10">따라하기·중노Ⅰ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td></td></tr>
+<tr id="act-34"><th scope="row"><code>&lt;act34&gt;</code></th><td>티아라1<br><small><a href="../sozai/sozai.htm?2E09">따라하기·경노Ⅰ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td></td></tr>
+<tr id="act-35"><th scope="row"><code>&lt;act35&gt;</code></th><td>리아1<br><small><a href="../sozai/sozai.htm?2E0A">따라하기·대검Ⅰ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td></td></tr>
+<tr id="act-36"><th scope="row"><code>&lt;act36&gt;</code></th><td>레일라1<br><small><a href="../sozai/sozai.htm?2E0B">따라하기·천룡곤Ⅰ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td></td></tr>
+<tr id="act-37"><th scope="row"><code>&lt;act37&gt;</code></th><td>프라우2<br><small><a href="../sozai/sozai.htm?1A83">따라하기·쌍검Ⅱ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td></td></tr>
+<tr id="act-38"><th scope="row"><code>&lt;act38&gt;</code></th><td>기넬2<br><small><a href="../sozai/sozai.htm?1A84">따라하기·해머Ⅱ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td></td></tr>
+<tr id="act-39"><th scope="row"><code>&lt;act39&gt;</code></th><td>칠카2<br><small><a href="../sozai/sozai.htm?1A85">따라하기·피리Ⅱ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td></td></tr>
+<tr id="act-40"><th scope="row"><code>&lt;act40&gt;</code></th><td>에드워드2<br><small><a href="../sozai/sozai.htm?1A86">따라하기·랜스Ⅱ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td></td></tr>
+<tr id="act-41"><th scope="row"><code>&lt;act41&gt;</code></th><td>나타샤2<br><small><a href="../sozai/sozai.htm?193F">따라하기·활Ⅱ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td></td></tr>
+<tr id="act-42"><th scope="row"><code>&lt;act42&gt;</code></th><td>티아라2<br><small><a href="../sozai/sozai.htm?1940">따라하기·경노Ⅱ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td></td></tr>
+<tr id="act-43"><th scope="row"><code>&lt;act43&gt;</code></th><td>플로라2<br><small><a href="../sozai/sozai.htm?1941">따라하기·한손검Ⅱ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td></td></tr>
+<tr id="act-44"><th scope="row"><code>&lt;act44&gt;</code></th><td>키스2<br><small><a href="../sozai/sozai.htm?1942">따라하기·태도Ⅱ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td></td></tr>
+<tr id="act-45"><th scope="row"><code>&lt;act45&gt;</code></th><td>유웰2<br><small><a href="../sozai/sozai.htm?3204">따라하기·중노Ⅱ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td></td></tr>
+<tr id="act-46"><th scope="row"><code>&lt;act46&gt;</code></th><td>타이조2<br><small><a href="../sozai/sozai.htm?3205">따라하기·건랜스Ⅱ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td></td></tr>
+<tr id="act-47"><th scope="row"><code>&lt;act47&gt;</code></th><td>리아2<br><small><a href="../sozai/sozai.htm?3206">따라하기·대검Ⅱ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td></td></tr>
+<tr id="act-48"><th scope="row"><code>&lt;act48&gt;</code></th><td>레일라2<br><small><a href="../sozai/sozai.htm?3207">따라하기·천룡곤Ⅱ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td></td></tr>
+<tr id="act-49"><th scope="row"><code>&lt;act49&gt;</code></th><td>무릎 꿇기<br><small><a href="../sozai/sozai.htm?3380">도게자 지침서</a></small></td><td><a href="../quest/xe_hr.htm#l9D17">엔도 금융으로 가는 길</a> 클리어 후 한정 가위바위보에서 별 5개 이상으로 정산</td><td>신시어</td></tr>
+<tr id="act-50"><th scope="row"><code>&lt;act50&gt;</code></th><td>버둥버둥<br><small><a href="../sozai/sozai.htm?337F">지타지타 지침서</a></small></td><td><a href="../quest/xe_hr.htm#l9D17">엔도 금융으로 가는 길</a> 클리어 후 한정 가위바위보에서 별 3개 이상으로 정산</td><td>신시어</td></tr>
+<tr id="act-51"><th scope="row"><code>&lt;act51&gt;</code></th><td>춤추기2<br><small><a href="../sozai/sozai.htm?3A2A">따라하기·춤Ⅱ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a><br>또는 <a href="../quest/ev_hr.htm#lCFD8">밀림에서의 탈출</a> · 서브A</td><td></td></tr>
+<tr id="act-52"><th scope="row"><code>&lt;act52&gt;</code></th><td>클로에1<br><small><a href="../sozai/sozai.htm?3A28">따라하기·도끼Ⅰ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td></td></tr>
+<tr id="act-53"><th scope="row"><code>&lt;act53&gt;</code></th><td>클로에2<br><small><a href="../sozai/sozai.htm?3A29">따라하기·도끼Ⅱ</a></small></td><td><a href="../shop/tenromedal.htm">길드 훈장 메달 150개</a></td><td></td></tr>
+<tr id="act-54"><th scope="row"><code>&lt;act54&gt;</code></th><td>앉기1<br><small><a href="../sozai/sozai.htm?3B6C">따라하기·앉기Ⅰ</a></small></td><td><a href="../shop/mezefes.htm">메제페스 포인트 교환</a> 2,000 FP</td><td>팬시 또는 플레저</td></tr>
+<tr id="act-55"><th scope="row"><code>&lt;act55&gt;</code></th><td>춤추기3<br><small><a href="../sozai/sozai.htm?3B6D">따라하기·춤Ⅲ</a></small></td><td><a href="../shop/mezefes.htm">메제페스 포인트 교환</a> 2,000 FP</td><td>팬시 또는 플레저</td></tr>
+<tr id="act-56"><th scope="row"><code>&lt;act56&gt;</code></th><td>춤추기4<br><small><a href="../sozai/sozai.htm?3B6E">따라하기·춤Ⅳ</a></small></td><td><a href="../shop/mezefes.htm">메제페스 포인트 교환</a> 2,000 FP</td><td>팬시 또는 플레저</td></tr>
+<tr id="act-57"><th scope="row"><code>&lt;act57&gt;</code></th><td>춤추기5<br><small><a href="../sozai/sozai.htm?3B6F">따라하기·춤Ⅴ</a></small></td><td><a href="../shop/mezefes.htm">메제페스 포인트 교환</a> 2,000 FP</td><td>팬시 또는 플레저</td></tr>
+<tr id="act-58"><th scope="row"><code>&lt;act58&gt;</code></th><td>감사<br><small><a href="../sozai/sozai.htm?3B70">따라하기·감사</a></small></td><td><a href="../shop/mezefes.htm">메제페스 포인트 교환</a> 2,000 FP</td><td>팬시 또는 플레저</td></tr>
+<tr id="act-59"><th scope="row"><code>&lt;act59&gt;</code></th><td>권유<br><small><a href="../sozai/sozai.htm?3C9C">따라하기·권유</a></small></td><td><a href="../shop/mezefes.htm">메제페스 포인트 교환</a> 2,000 FP</td><td>팬시 또는 플레저</td></tr>
+<tr id="act-60"><th scope="row"><code>&lt;act60&gt;</code></th><td>에어 노래<br><small><a href="../sozai/sozai.htm?3C9D">따라하기·헛노래</a></small></td><td><a href="../shop/mezefes.htm">메제페스 포인트 교환</a> 2,000 FP</td><td>팬시 또는 플레저</td></tr>
+<tr id="act-61"><th scope="row"><code>&lt;act61&gt;</code></th><td>에어 탄<br><small><a href="../sozai/sozai.htm?3C9E">따라하기·헛발사</a></small></td><td><a href="../shop/mezefes.htm">메제페스 포인트 교환</a> 2,000 FP</td><td>팬시 또는 플레저</td></tr>
+<tr id="act-62"><th scope="row"><code>&lt;act62&gt;</code></th><td>아이코<br><small><a href="../sozai/sozai.htm?3C9F">따라하기·맞장구</a></small></td><td><a href="../shop/mezefes.htm">메제페스 포인트 교환</a> 2,000 FP</td><td>팬시 또는 플레저</td></tr>
+<tr id="act-63"><th scope="row"><code>&lt;act63&gt;</code></th><td>제지<br><small><a href="../sozai/sozai.htm?3CA0">따라하기·제지</a></small></td><td><a href="../shop/mezefes.htm">메제페스 포인트 교환</a> 2,000 FP</td><td>팬시 또는 플레저</td></tr>
+<tr id="act-64"><th scope="row"><code>&lt;act64&gt;</code></th><td>대화하기<br><small><a href="../sozai/sozai.htm?3FE8">따라하기·말하기</a></small></td><td><a href="../shop/mezefes.htm">메제페스 포인트 교환</a> 2,000 FP</td><td>팬시 또는 플레저</td></tr>
+<tr id="act-65"><th scope="row"><code>&lt;act65&gt;</code></th><td>춤추기6<br><small><a href="../sozai/sozai.htm?3FE9">따라하기·춤Ⅵ</a></small></td><td><a href="../shop/mezefes.htm">메제페스 포인트 교환</a> 2,000 FP</td><td>팬시 또는 플레저</td></tr>
+<tr id="act-66"><th scope="row"><code>&lt;act66&gt;</code></th><td>춤추기7<br><small><a href="../sozai/sozai.htm?3FEA">따라하기·춤Ⅶ</a></small></td><td><a href="../shop/mezefes.htm">메제페스 포인트 교환</a> 2,000 FP</td><td>팬시 또는 플레저</td></tr>
 </tbody>
 </table>
-<hr>
-<p><small>운영 월드 설정·이벤트 등록과 클라이언트 해금 조건을 기준으로 정리했습니다. 각 항목의 수령과 재접속 후 보존은 별도 인게임 검증이 필요합니다.
-<a href="https://byuwasoku.hatenablog.com/entry/2019/08/22/120225">일본 레전드 라스터 액션 목록</a> ·
-<a href="https://byuwasoku.hatenablog.com/entry/2019/08/22/120236">일본 추가 액션 목록</a> ·
-<a href="https://dengekionline.com/elem/000/000/826/826066/">울키 선행 체험 기록</a></small></p>
 </body>
 </html>
-
