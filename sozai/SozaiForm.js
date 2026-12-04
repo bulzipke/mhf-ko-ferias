@@ -251,7 +251,7 @@ MST_Item = MST_Quest = MST_Saisyu = MST_Mos = MST_Other =null;
 
 //武器防具
 addEvent(document.getElementById("b_yt"),"click",function () {
-var BouguName = {"h":"머리 방어구","b":"몸통 방어구","a":"팔 방어구","w":"허리 방어구","l":"다리 방어구","d":"장식품","p":"장식품","c":"커프","t":"천랑석","f":"장식품","k":"천각인","z":"커프Ｚ","s":"시질","n":"네코","H":"Ｐ머리","B":"Ｐ몸통"},
+var BouguName = {"h":"머리 방어구","b":"몸통 방어구","a":"팔 방어구","w":"허리 방어구","l":"다리 방어구","d":"장식품","p":"장식품","c":"커프","t":"천랑석","f":"장식품","k":"천각인","z":"커프Ｚ","s":"시질","n":"고양이","H":"Ｐ머리","B":"Ｐ몸통"},
 	BouguId = {"h":"head","b":"body","a":"arm","w":"wst","l":"leg","d":"deco","c":"decocf","p":"decosp","n":"deconk","t":"decotr","f":"decotf","k":"decotk","z":"decocz","s":"sigil","H":"head_partnya","B":"body_partnya"},
 	BukiName = {0:"대검",1:"헤비보우건..",2:"해머",3:"랜스",4:"한손검",5:"라이트보우건",6:"쌍검",7:"태도",8:"수렵피리",9:"건랜스","A":"활","B":"천룡곤","C":"슬래시액스","D":"마그넷스파이크","a":"Ｐ대검","c":"Ｐ해머"},
 	BukiId = {0:"taiken",1:"heavy",2:"hammer",3:"lance",4:"katate",5:"right",6:"souken",7:"tachi",8:"horn",9:"gunlance","A":"yumi","B":"tonfa","C":"slaxe","D":"magspike","a":"taiken_partnya","c":"hammer_partnya"},
