@@ -127,7 +127,7 @@ creQueLink(MST_Quest.Sugo[item_id],document.getElementById("que_sugo"));
 creQueLink(MST_Quest.G[item_id],document.getElementById("que_g"));
 //------------------------------------店売り----------
 if (MST_Other.Shop[item_id]) {
-	var ShopName = ["종합（기본）","종합（서적）","종합（탄병）","종합（도구）","종합（대투기장）","종합（잡화）","종합（길드 공헌P교환）","식료품점","조합상점","사격게임","수렵단 상점","마이 파크잡화점","PC방아이템 상점","헌터축제","기구내","특수 아이템 상점","수렵단 접수처","대토벌기구내","천랑내","가희(교환）","가희(한정교환）","종합(금빛)","수련도내","수련도(교환)","부채 고양이","수렵단 요격전","메제페스"];
+	var ShopName = ["종합（기본）","종합（서적）","종합（탄병）","종합（도구）","종합（대투기회）","종합（잡화）","종합（길드 공헌P교환）","식료품점","조합상점","사격게임","수렵단 상점","마이 파크잡화점","PC방아이템 상점","헌터축제","기구내","특수 아이템 상점","수렵단 접수처","대토벌기구내","천랑내","가희(교환）","가희(한정교환）","종합(금빛)","수련도내","수련도(교환)","부채 고양이","수렵단 요격전","메제페스"];
 	for (var i = 0,list = MST_Other.Shop[item_id].split(","),m = list.length,txt = ""; i < m; txt += ShopName[+list[i].substring(0,2)] + list[i++].substring(2) + "로 판매<br>");
 	document.getElementById("shop").innerHTML = txt;
 }
