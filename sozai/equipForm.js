@@ -71,7 +71,7 @@ function buildIndex() {
                 if (inGroup(groups.G, code)) { suffix = '_g'; }
                 else if (inGroup(groups.SP, code)) { suffix = '_sp'; }
                 else if (inGroup(groups.Neko, code)) { suffix = '_n'; }
-                else if (inGroup(groups.Sinka, code)) { suffix = '_s'; }
+                else if (inGroup(groups.Sinka, code) || FeriasPages.evolution[code]) { suffix = '_s'; }
                 category = 'buki';
                 label = BukiName[type];
                 href = '../buki/' + BukiId[type] + suffix + '.htm#l' + id;
@@ -82,9 +82,11 @@ function buildIndex() {
                     href = '../bougu/' + BouguId[type] + '.htm#l' + id;
                 } else {
                     category = 'bougu';
-                    if (type === 'H' || type === 'B') {
+                    if (type === 'H' || type === 'B' || FeriasPages.directArmor[code]) {
                         href = '../bougu/' + BouguId[type] + '.htm#l' + id;
-                    } else if (name.lastIndexOf('SP') !== -1) {
+                    } else if (id === 'xxxx') {
+                        href = '../bougu/' + BouguId[type] + 'sp.htm';
+                    } else if (FeriasPages.spArmor[code]) {
                         href = '../bougu/' + BouguId[type] + 'sp.htm#l' + id;
                     } else {
                         href = '../bougu/_tree.htm#' + BouguId[type].charAt(0) + id;

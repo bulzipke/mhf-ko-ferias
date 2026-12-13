@@ -277,7 +277,7 @@ if (MST_Equip.Sozai[item_id]) {
 			sp = "_sp";
 		} else if (MST_Equip.Neko.indexOf(eq_rui+eq_id) !== -1) { //剛ねこ武器
 			sp = "_n";
-		} else if (MST_Equip.Sinka.indexOf(eq_rui+eq_id) !== -1) { //進化武器
+		} else if (MST_Equip.Sinka.indexOf(eq_rui+eq_id) !== -1 || FeriasPages.evolution[eq_rui+eq_id]) { //進化武器
 			sp = "_s";
 		}
 		txt += "<tr><td>" + BukiName[eq_rui] + "</td><td><a href='../buki/" + BukiId[eq_rui] + sp + ".htm#l" + eq_id + lv + "'>" + eq_name + "</a></td><td>" + Craft[eq_cra] + lv + "</td><td style=\"text-align:right;\">" + su + "</td></tr>";
@@ -302,9 +302,11 @@ if (MST_Equip.Sozai[item_id]) {
 		} else {
 			//防具
 			var href;
-			if (eq_rui === "H" || eq_rui === "B") {
+			if (eq_rui === "H" || eq_rui === "B" || FeriasPages.directArmor[eq_rui+eq_id]) {
 				href = "../bougu/" + BouguId[eq_rui] + ".htm#l" + eq_id;
-			} else if (eq_name.lastIndexOf("SP") !== -1) {
+			} else if (eq_id === "xxxx") {
+				href = "../bougu/" + BouguId[eq_rui] + "sp.htm";
+			} else if (FeriasPages.spArmor[eq_rui+eq_id]) {
 				href = "../bougu/" + BouguId[eq_rui] + "sp.htm#l" + eq_id;
 			} else {
 				href = "../bougu/_tree.htm#" + BouguId[eq_rui].charAt(0) + eq_id;

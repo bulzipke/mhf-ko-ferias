@@ -80,11 +80,13 @@ var selectSet2 = function(e,t,v) {
 
 //初期設定
 
-var treeCK = document.getElementById("gun") === null
+var pageName = location.pathname.substring(location.pathname.lastIndexOf("/") + 1),
+	weapon = pageName.split(/[_.]/)[0],
+	treeCK = document.getElementById("gun") === null,
 
-	ckG = location.pathname.indexOf("_g") !== -1,
+	ckG = /_g\.htm$/.test(pageName),
 
-	ckS = location.pathname.indexOf("_s") !== -1,
+	ckS = /_s\.htm$/.test(pageName),
 
 	ckGS = ckG || ckS ? 0 : 1,
 
@@ -198,7 +200,7 @@ tH.cells[0].appendChild(dt);
 
 if (treeCK){ //剣士弓
 
-	if (location.pathname.indexOf("yumi") === -1) {
+	if (pageName.indexOf("yumi") === -1) {
 
 		//状態異常
 
@@ -262,7 +264,7 @@ if (treeCK){ //剣士弓
 
 	};
 
-	if (location.pathname.indexOf("gunlance") !== -1) {
+	if (pageName.indexOf("gunlance") !== -1) {
 
 		//ガンランス
 
@@ -276,7 +278,7 @@ if (treeCK){ //剣士弓
 
 		};
 
-	} else if (location.pathname.indexOf("horn") !== -1) {
+	} else if (pageName.indexOf("horn") !== -1) {
 
 		//狩猟笛
 
@@ -292,7 +294,7 @@ if (treeCK){ //剣士弓
 
 		};
 
-	} else if (location.pathname.indexOf("slaxe") !== -1) {
+	} else if (pageName.indexOf("slaxe") !== -1) {
 
 		//ガンランス
 
@@ -306,7 +308,7 @@ if (treeCK){ //剣士弓
 
 		};
 
-	} else if (location.pathname.indexOf("yumi") !== -1) {
+	} else if (pageName.indexOf("yumi") !== -1) {
 
 		//弓
 
@@ -688,6 +690,18 @@ var partnya = /_partnya\.htm$/.test(location.pathname);
 var tree = document.getElementById("tree"),
 	categories = tree.querySelectorAll("span[id]"),
 	panels = tree.querySelectorAll("#tree > div[id]");
+if (!partnya) {
+	// These categories are only available for the original weapon types.
+	for (var i = 0; i < categories.length; i++) {
+		var id = categories[i].id;
+		if (((id === "t3" || id === "t6") && /^(tonfa|slaxe|magspike)$/.test(weapon)) ||
+			(id === "t6" && /^(heavy|right)$/.test(weapon))) {
+			categories[i].setAttribute("aria-disabled", "true");
+			categories[i].style.color = "#666";
+			categories[i].style.cursor = "default";
+		}
+	}
+}
 if (partnya) {
 	for (var index = 0; index < categories.length; index++) {
 		var category = categories[index],
@@ -735,68 +749,9 @@ function (evt) {
 
 		if (!partnya) {
 
-			switch (t.id) {
-
-			case "t3": //SP
-
-				if (location.pathname.indexOf("_sp.") === -1) {
-
-					var w = location.pathname.split(".")[0].split("_")[0];
-
-					location.href = w + "_sp.htm#" + t.id;
-
-				}
-
-				break;
-
-			case "t5": //進化
-
-				if (location.pathname.indexOf("_s.") === -1) {
-
-					var w = location.pathname.split(".")[0].split("_")[0];
-
-					location.href = w + "_s.htm#" + t.id;
-
-				}
-
-				break;
-
-			case "t6": //剛猫
-
-				if (location.pathname.indexOf("_n.") === -1) {
-
-					var w = location.pathname.split(".")[0].split("_")[0];
-
-					location.href = w + "_n.htm#" + t.id;
-
-				}
-
-				break;
-
-			case "t8": //G
-
-				if (location.pathname.indexOf("_g.") === -1) {
-
-					var w = location.pathname.split(".")[0].split("_")[0];
-
-					location.href = w + "_g.htm#" + t.id;
-
-				}
-
-				break;
-
-			default : //通常
-
-				if (location.pathname.indexOf("_") !== -1) {
-
-					var w = location.pathname.split(".")[0].split("_")[0];
-
-					location.href = w + ".htm#" + t.id;
-
-				}
-
-			}
-
+			var suffix = {t3:"_sp", t5:"_s", t6:"_n", t8:"_g"}[t.id] || "";
+			var targetPage = weapon + suffix + ".htm";
+			if (pageName !== targetPage) location.href = targetPage + "#" + t.id;
 		} else {
 
 			location.href = "#" + t.id;
@@ -809,7 +764,7 @@ function (evt) {
 
 });
 
-if (treeCK && location.pathname.indexOf("yumi") === -1) {
+if (treeCK && pageName.indexOf("yumi") === -1) {
 
 	var GaugeType = {
 
@@ -2521,42 +2476,30 @@ function (evt) {
 
 });
 
-//G級リンク改善
-
-if (!ckG && !partnya) {
-
-	addEvent(document.getElementById("tree"),"click",
-
-	function (evt) {
-
-		/*@if (@_jscript_version < 9)
-
-		var t = evt.srcElement;
-
-		@else@*/
-
-		var t = evt.target;
-
-		/*@end@*/
-
-		if (t.tagName === "A"){
-
-			var s = document.getElementsByTagName("select")[0];
-
-			if (+s.value > 1) {
-
-				location.hash = t.href.split("#")[1] + s.value;
-
-				return false;
-
-			}
-
+// Material links can point to an intermediate level hidden on first load.
+if (ckG || ckS) {
+	var revealLevel = function () {
+		if (!/^#l[0-9A-F]{4}(?:[1-9][0-9]?|100)?$/.test(location.hash)) return;
+		var cell = document.getElementById(location.hash.substring(1));
+		if (cell && cell.parentNode.style.display === "none") {
+			cell.parentNode.style.display = "";
+			cell.scrollIntoView();
 		}
-
+	};
+	addEvent(window, "hashchange", revealLevel);
+	addEvent(window, "load", revealLevel);
+	addEvent(tree, "click", function (evt) {
+		var link = evt.target || evt.srcElement;
+		if (link.tagName !== "A" || link.pathname !== location.pathname ||
+			!/^#l[0-9A-F]{4}$/.test(link.hash)) return;
+		var level = +document.getElementsByTagName("thead")[0].getElementsByTagName("select")[0].value;
+		var anchor = link.hash + level;
+		if (level > 1 && document.getElementById(anchor.substring(1))) {
+			evt.preventDefault();
+			location.hash = anchor;
+		}
 	});
-
 }
-
 //ページ離脱時に保存
 
 if (treeCK){ //剣士弓
@@ -2607,23 +2550,6 @@ if (treeCK){ //剣士弓
 
 	});
 
-}
-
-function restoreCategory(category) {
-	if (!category) return;
-
-	if (partnya) {
-		showCategory(category);
-		return;
-	}
-
-	/*@if (@_jscript_version < 9)
-	category.fireEvent("onclick");
-	@else@*/
-	var evt = document.createEvent("MouseEvents");
-	evt.initEvent("click", true, true);
-	category.dispatchEvent(evt);
-	/*@end@*/
 }
 
 //オンロード
@@ -2747,7 +2673,7 @@ if (w.indexOf("buki=" + location.pathname+location.hash) !== -1) {
 	var savedCategory = s2 && document.getElementById("t"+s2);
 
 	if (savedCategory) {
-		restoreCategory(savedCategory);
+		showCategory(savedCategory);
 	}
 
 	document.getElementById("tree").scrollTop = parseInt(w[8]);
@@ -2768,7 +2694,7 @@ if (w.indexOf("buki=" + location.pathname+location.hash) !== -1) {
 
 				var treeId = creB[i].id.substring(0,creB[i].id.length-1);
 
-				restoreCategory(document.getElementById(treeId));
+				showCategory(document.getElementById(treeId));
 
 				//
 
